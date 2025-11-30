@@ -1,0 +1,20 @@
+# Backend
+backend/target/
+*.class
+*.jar
+*.log
+
+# Frontend
+vitresult/node_modules/
+vitresult/build/
+frontend/node_modules/
+frontend/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
